@@ -77,3 +77,18 @@ footer {
   background-color: black;
   color: whitesmoke;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+.btn-topo {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  padding: 12px 16px;
+  background: #183C63;
+  color: white;
+  text-decoration: none;
+  border-radius: 50%;
+}
